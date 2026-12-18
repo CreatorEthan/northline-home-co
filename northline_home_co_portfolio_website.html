@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Northline Home Co. — thoughtful home services, dependable people, and quality work.">
+  <title>Northline Home Co. | Home, Made Better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172522;--muted:#66736e;--green:#244f43;--lime:#d6edaa;--cream:#f7f7f2;--line:#e4e8e1;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topbar{background:var(--ink);color:#e9eee8;font-size:12px;letter-spacing:.04em;padding:10px 0}
+    .topbar .wrap{display:flex;justify-content:space-between;gap:16px}
+    header{background:rgba(247,247,242,.94);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(23,37,34,.08);backdrop-filter:blur(12px)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{flex-shrink:0}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:19px}
+    .brand-mark{width:34px;height:34px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:var(--lime);font-size:18px}
+    .navlinks{display:flex;align-items:center;gap:24px;font-size:13px;color:#4c5a54;white-space:nowrap}.navlinks a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:6px;background:var(--green);color:white;font-weight:700;font-size:13px;transition:.2s;border:1px solid var(--green)}
+    .btn:hover{background:#183a31;transform:translateY(-1px)}.btn.light{background:transparent;color:var(--green);border-color:#b9c8be}
+    .hero{padding:96px 0 88px;overflow:hidden;background:radial-gradient(ellipse at 88% 20%,#e6eee3 0,transparent 38%),var(--cream)}.hero-grid{display:grid;grid-template-columns:1fr;align-items:center;gap:0;max-width:850px}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:26px;height:1px;background:#739081}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.055em}h1{font-size:clamp(44px,5.2vw,68px);line-height:1.04;margin:20px 0 22px;font-weight:700;max-width:560px}
+    h1 em{font-style:normal;color:#648373}.hero-copy{font-size:16px;line-height:1.8;color:var(--muted);max-width:590px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.trust{display:flex;align-items:center;gap:14px;margin-top:35px;color:var(--muted);font-size:12px}
+    .avatars{display:flex}.avatars span{width:29px;height:29px;border-radius:50%;border:2px solid var(--cream);margin-left:-7px;background:#d9c3a7;display:grid;place-items:center;font-size:10px;color:#31443b}.avatars span:first-child{margin-left:0;background:#b7c9b4}.avatars span:nth-child(2){background:#e5b99e}.avatars span:nth-child(3){background:#c4c7d9}
+    .hero-visual{position:relative;min-height:475px}.hero-photo{position:absolute;inset:0;border-radius:10px;overflow:hidden;background:#d7ded4;box-shadow:0 18px 45px #17252212}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+        .proof{background:#fff;border-block:1px solid var(--line);padding:24px 0}.proof-row{display:flex;align-items:center;justify-content:space-between;gap:25px}.proof-label{font-size:11px;color:#7a8780;text-transform:uppercase;letter-spacing:.13em;font-weight:700}.proof-items{display:flex;gap:36px;align-items:center;color:#68766e;font-family:Manrope;font-weight:700;font-size:14px}
+    section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-head h2{font-size:clamp(32px,4vw,46px);line-height:1.1;margin:13px 0 0;max-width:510px}.section-head p{max-width:390px;color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:white;border:1px solid var(--line);border-radius:8px;padding:27px;min-height:235px}.service-icon{width:42px;height:42px;background:#edf3e9;border-radius:8px;display:grid;place-items:center;color:var(--green);font-size:19px}.service h3{font-size:20px;margin:24px 0 10px}.service p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+    .about{background:#eaf0e8}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.about-visual{min-height:430px;border-radius:9px;background:linear-gradient(145deg,#244f43,#183a31);color:#f7f7f2;padding:48px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.about-visual:after{content:'';position:absolute;width:330px;height:330px;border:1px solid #ffffff28;border-radius:50%;right:-85px;top:50px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff08}.about-visual-mark{width:48px;height:48px;border-radius:14px;background:#d6edaa;color:#244f43;display:grid;place-items:center;font:800 24px Manrope;z-index:1}.about-visual-title{font:700 clamp(34px,4vw,50px)/1.08 Manrope;letter-spacing:-.055em;z-index:1}.about-visual-title em{font-style:normal;color:#d6edaa}.about-visual-note{max-width:260px;color:#d1ddd5;font-size:13px;line-height:1.7;z-index:1}.about-visual-lines{display:flex;gap:7px;z-index:1}.about-visual-lines span{height:4px;width:38px;border-radius:4px;background:#d6edaa}.about-visual-lines span:nth-child(2){width:20px;opacity:.55}.about-visual-lines span:nth-child(3){width:12px;opacity:.3}.about h2{font-size:clamp(34px,4vw,48px);line-height:1.1;margin:17px 0}.about p{font-size:14px;line-height:1.85;color:#637168}.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:25px 0 30px;font-size:12px;font-weight:700}.checks span:before{content:"✓";color:#47715c;margin-right:9px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.step{border-top:1px solid #cfd8d0;padding-top:20px}.step-no{font-size:11px;color:#789080;letter-spacing:.12em;font-weight:700}.step h3{font-size:20px;margin:17px 0 8px}.step p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+    .cta{padding:0 0 92px}.cta-panel{background:var(--green);color:white;border-radius:10px;padding:55px 60px;display:flex;justify-content:space-between;align-items:center;gap:30px}.cta-panel h2{font-size:clamp(30px,4vw,43px);line-height:1.1;margin:0 0 12px;max-width:520px}.cta-panel p{color:#d1ddd5;font-size:13px;margin:0}.cta-panel .btn{background:var(--lime);border-color:var(--lime);color:var(--ink);white-space:nowrap}
+    footer{background:#172522;color:#e7eee8;padding:36px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer-note{color:#aab8ae;font-size:11px}.footer-links{display:flex;gap:22px;font-size:12px;color:#d4ded6}
+    @media(max-width:980px){.navlinks{gap:15px;font-size:12px}.brand{font-size:16px}nav>.btn{padding:12px 15px;font-size:12px}}
+    @media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:38px}.hero{padding-top:55px}.section-head{display:block}.section-head p{margin-top:18px}.proof-row{align-items:flex-start;flex-direction:column}.proof-items{flex-wrap:wrap;gap:18px}.cta-panel{padding:38px;align-items:flex-start;flex-direction:column}}
+    @media(max-width:620px){.wrap{width:min(100% - 32px,1160px)}.topbar .wrap{justify-content:center}.topbar .wrap span:last-child{display:none}nav{height:68px}.navlinks{display:none}.hero{padding:48px 0}.services,.steps{grid-template-columns:1fr}.service{min-height:auto}.about-visual{min-height:300px;padding:30px}section{padding:68px 0}.checks{grid-template-columns:1fr}.cta{padding-bottom:68px}.cta-panel{padding:30px 24px}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>DEPENDABLE HOME SERVICES · THOUGHTFUL WORK</span><span>Serving the greater community · Mon–Sat</span></div></div>
+  <header><nav class="wrap">
+    <a class="brand" href="#"><span class="brand-mark">N</span> NORTHLINE <span style="font-weight:500;color:#738078;margin-left:-8px">HOME CO.</span></a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#about">About us</a><a href="#process">Our process</a></div>
+    <a class="btn" href="#contact">Let’s talk ↗</a>
+  </nav></header>
+  <main>
+    <section class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">A better kind of home service</div>
+        <h1>Your home.<br><em>Well cared for.</em></h1>
+        <p class="hero-copy">From the little fixes to the bigger to-do list, Northline makes taking care of your home feel simple. Reliable people, thoughtful details, and work done right.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Tell us what you need ↗</a><a class="btn light" href="#services">Explore services</a></div>
+        <div class="trust"><div class="avatars"><span>J</span><span>M</span><span>A</span></div><span><strong style="color:var(--ink)">Local people. Personal service.</strong><br>Here when you need a hand.</span></div>
+      </div>
+    </div></section>
+    <div class="proof"><div class="wrap proof-row"><div class="proof-label">A straightforward experience, from start to finish</div><div class="proof-items"><span>GOOD PEOPLE</span><span>QUALITY WORK</span><span>NO GUESSWORK</span><span>REAL FOLLOW-THROUGH</span></div></div></div>
+    <section id="services"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">What we can help with</div><h2>Practical help.<br>Thoughtful results.</h2></div><p>Every home is different. We take the time to understand what you need, explain the options, and make a plan that works for you.</p></div>
+      <div class="services">
+        <article class="service"><div class="service-icon">⌂</div><h3>Home upkeep</h3><p>Seasonal check-ins, small repairs, and the everyday maintenance that keeps your space feeling its best.</p></article>
+        <article class="service"><div class="service-icon">✳</div><h3>Small improvements</h3><p>Thoughtful updates and finishing touches that make your home work better for the way you live.</p></article>
+        <article class="service"><div class="service-icon">↗</div><h3>Project support</h3><p>A helpful hand planning your next project, coordinating details, and keeping the process moving.</p></article>
+      </div>
+    </div></section>
+    <section class="about" id="about"><div class="wrap about-grid">
+      <div class="about-visual"><div class="about-visual-mark">N</div><div class="about-visual-title">Home care,<br><em>made simpler.</em></div><div class="about-visual-note">Thoughtful service. Clear communication. Work you can feel good about.</div><div class="about-visual-lines"><span></span><span></span><span></span></div></div>
+      <div><div class="eyebrow">A little about Northline</div><h2>Good work starts with listening.</h2><p>We believe home services should feel personal, clear, and dependable. That means showing up when we say we will, respecting your space, and keeping you in the loop along the way.</p><p>We're here to make the work feel easier — with practical advice, careful attention, and a team that treats your home like it matters.</p><div class="checks"><span>Clear communication</span><span>Respect for your space</span><span>Careful attention</span><span>Reliable follow-through</span></div><a class="btn" href="#contact">Get to know us ↗</a></div>
+    </div></section>
+    <section id="process"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">How it works</div><h2>Simple from the<br>first hello.</h2></div><p>No confusing steps or unanswered questions. Just a clear process and a real person to help you along the way.</p></div>
+      <div class="steps"><div class="step"><div class="step-no">01 / TELL US WHAT YOU NEED</div><h3>Start a conversation</h3><p>Share a little about your home and what you'd like help with. We'll listen and ask the right questions.</p></div><div class="step"><div class="step-no">02 / GET A CLEAR PLAN</div><h3>Review your options</h3><p>We'll talk through the scope, timing, and next steps so you know what to expect.</p></div><div class="step"><div class="step-no">03 / LET'S GET IT DONE</div><h3>Enjoy the peace of mind</h3><p>We take care of the work and keep you updated, right through to the final details.</p></div></div>
+    </div></section>
+    <section class="cta" id="contact"><div class="wrap"><div class="cta-panel"><div><h2>Ready to cross a few things off your list?</h2><p>Tell us what you have in mind. We'll help you figure out the next step.</p></div><a class="btn" href="mailto:hello@northlinehome.example?subject=I'd%20like%20a%20quote">Let's talk ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><a class="brand" href="#"><span class="brand-mark">N</span> NORTHLINE HOME CO.</a><div class="footer-note">© 2026 Northline Home Co. · Concept website for portfolio demonstration.</div><div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></footer>
+</body>
+</html>
